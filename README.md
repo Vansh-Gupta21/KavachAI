@@ -14,6 +14,8 @@
 
 ---
 
+**Pitch Deck- https://docs.google.com/presentation/d/1I-hUi19mfMP6534DZQ36BzXvBU8gahZz/edit?usp=sharing&ouid=117972819428610381312&rtpof=true&sd=true**
+
 ## 💥 The Number That Started Everything
 
 > **₹2,400 crore.**
